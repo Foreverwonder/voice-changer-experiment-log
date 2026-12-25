@@ -1,0 +1,22 @@
+{
+  "note": "Rounded offline CPU benchmark summary for Plachtaa/seed-vc (f0_condition=False, diffusion_steps=25, cfg_rate=0.7, fp32).",
+  "hardware_class": "Thin-and-light laptop CPU (no discrete GPU)",
+  "model_load_approx_s": 2.7,
+  "sample_duration_approx_s": 18,
+  "demos": [
+    {
+      "id": "05_ai_seedvc_wenrou",
+      "ref_style": "gentle_female",
+      "f0_median_approx_hz": 242,
+      "infer_time_approx_s": 107,
+      "rtf_approx": 6.0
+    },
+    {
+      "id": "06_ai_seedvc_yujie",
+      "ref_style": "bright_female",
+      "f0_median_approx_hz": 295,
+      "infer_time_approx_s": 105,
+      "rtf_approx": 5.8
+    }
+  ]
+}

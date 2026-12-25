@@ -1,0 +1,24 @@
+# Audio & recordings (never commit personal voice data)
+*.wav
+*.m4a
+*.mp3
+*.flac
+*.ogg
+*.opus
+
+# Heavy AI model weights & archives
+*.pth
+*.pt
+*.onnx
+*.index
+*.safetensors
+*.bin
+*.7z
+*.zip
+
+# Python / OS / Logs
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,52 @@
+{
+  "note": "Rounded summary metrics from an anonymous ~34s male gaming-callout sample (exact raw audio and biometric fingerprint omitted).",
+  "sample_summary": {
+    "duration_approx_s": 34,
+    "sample_rate_hz": 48000,
+    "snr_est_db_approx": 29,
+    "f0_median_approx_hz": 100,
+    "f0_p10_p90_approx_hz": [
+      86,
+      114
+    ],
+    "f1_f4_approx_hz": [
+      310,
+      1540,
+      2475,
+      3150
+    ],
+    "proximity_low_vs_mid_db_approx": 7
+  },
+  "dsp_presets_summary": [
+    {
+      "id": "00_original_cleaned",
+      "engine": "HP+Denoise+Gate",
+      "f0_median_approx_hz": 101,
+      "peak_dbfs": -1.5
+    },
+    {
+      "id": "01_dsp_praat_yujie",
+      "engine": "Praat PSOLA",
+      "f0_median_approx_hz": 199,
+      "peak_dbfs": -1.5
+    },
+    {
+      "id": "02_dsp_praat_wenrou",
+      "engine": "Praat PSOLA",
+      "f0_median_approx_hz": 220,
+      "peak_dbfs": -1.5
+    },
+    {
+      "id": "03_dsp_world_qingleng",
+      "engine": "WORLD Vocoder",
+      "f0_median_approx_hz": 207,
+      "peak_dbfs": -1.5
+    },
+    {
+      "id": "04_dsp_world_tianmei",
+      "engine": "WORLD Vocoder",
+      "f0_median_approx_hz": 241,
+      "peak_dbfs": -1.5
+    }
+  ]
+}
